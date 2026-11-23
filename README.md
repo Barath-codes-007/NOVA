@@ -100,5 +100,11 @@ Measured Bluetooth-vs-Internet benchmarks · tray icon · multi-monitor absolute
 ## Project layout
 `host/` (server, security, input, actions, macros, touchpad, profiles, storage, desktop_ui) · `mobile/` (PWA) · `shared/` (schemas, protocol) · `tests/` · `docs/` · `scripts/`
 
+🌐 Deployment
+
+NOVA is deployed using Render.
+
+Live URL: https://nova-pjyn.onrender.com
+
 ## License
 MIT — see `LICENSE`. © 2026 Barath.
